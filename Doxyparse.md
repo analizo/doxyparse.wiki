@@ -15,4 +15,6 @@ Then run (as **root**):
 
 ### Download binaries
 
-* ...
+Get the binaries from the latest release:
+
+* https://github.com/analizo/doxyparse/releases/latest
