@@ -22,3 +22,8 @@ Get the binaries from the latest release:
 * https://github.com/analizo/doxyparse/releases/latest
 
 ### From sources
+
+Get the latest source code from master branch and run:
+
+    cmake -G "Unix Makefiles" -Dbuild_parse=ON
+    make
