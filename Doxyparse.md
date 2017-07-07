@@ -1,1 +1,17 @@
 Doxyparse is a multi-language source code parser, based on Doxygen's engine.
+
+### Debian package
+
+Add the entries below in your `/etc/apt/sources.list.d/analizo.list`:
+
+    deb http://www.analizo.org/download/ ./
+    deb-src http://www.analizo.org/download/ ./
+
+Then run (as **root**):
+    wget -O - http://www.analizo.org/download/signing-key.asc | apt-key add -
+    apt-get update
+    apt-get install doxyparse
+
+### Download binaries
+
+* ...
