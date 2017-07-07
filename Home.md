@@ -27,3 +27,5 @@ Get the latest source code from master branch and run:
 
     cmake -G "Unix Makefiles" -Dbuild_parse=ON
     make
+
+If you need more details about compilling see [BUILD.txt](../blob/master/BUILD.txt) file.
