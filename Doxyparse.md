@@ -1,5 +1,7 @@
 Doxyparse is a multi-language source code parser, based on Doxygen's engine.
 
+## Installation
+
 ### Debian package
 
 Add the entries below in your `/etc/apt/sources.list.d/analizo.list`:
@@ -18,3 +20,5 @@ Then run (as **root**):
 Get the binaries from the latest release:
 
 * https://github.com/analizo/doxyparse/releases/latest
+
+### From sources
