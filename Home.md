@@ -1,3 +1,5 @@
+**ALERT** this instructions are outdated, doxyparse is now part of oficial doxygen project and all instructions and aditional data is going to be maintaned there https://github.com/doxygen/doxygen
+
 Doxyparse is a multi-language source code parser, based on Doxygen's engine.
 
 ## Installation
